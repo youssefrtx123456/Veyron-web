@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>𝑽𝑬𝒀𝑹𝑶𝑵</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{
+font-family:Poppins,sans-serif;
+background:#050816;
+color:#fff;
+overflow-x:hidden;
+}
+body::before{
+content:"";
+position:fixed;inset:0;
+background:
+radial-gradient(circle at 20% 20%,rgba(0,255,255,.18),transparent 30%),
+radial-gradient(circle at 80% 30%,rgba(255,255,255,.12),transparent 25%),
+radial-gradient(circle at 50% 80%,rgba(0,255,255,.12),transparent 30%);
+filter:blur(40px);
+z-index:-1;
+animation:float 10s infinite alternate;
+}
+@keyframes float{from{transform:translateY(-20px)}to{transform:translateY(20px)}}
+nav{
+position:fixed;top:20px;left:50%;transform:translateX(-50%);
+width:90%;max-width:1200px;
+display:flex;justify-content:space-between;align-items:center;
+padding:16px 24px;
+background:rgba(255,255,255,.05);
+backdrop-filter:blur(20px);
+border:1px solid rgba(255,255,255,.08);
+border-radius:18px;
+z-index:1000;
+}
+nav a{color:#fff;text-decoration:none;margin-left:20px}
+.hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+flex-direction:column;
+text-align:center;
+padding:120px 20px;
+}
+.avatar{
+width:230px;height:230px;border-radius:50%;
+border:6px solid #fff;
+box-shadow:0 0 80px rgba(255,255,255,.8);
+object-fit:cover;
+}
+.online{margin-top:18px;color:#00ff9d;font-weight:700}
+h1{font-size:clamp(4rem,10vw,8rem);font-weight:800}
+.type{color:#9be7ff;margin-top:10px;font-size:1.2rem}
+.btns{display:flex;gap:15px;flex-wrap:wrap;margin-top:35px}
+.btn{
+padding:14px 26px;
+background:rgba(255,255,255,.08);
+border:1px solid rgba(255,255,255,.1);
+backdrop-filter:blur(15px);
+border-radius:14px;
+color:white;text-decoration:none;
+transition:.3s;
+}
+.btn:hover{transform:translateY(-5px);box-shadow:0 0 30px rgba(0,255,255,.3)}
+section{padding:100px 8%}
+.title{text-align:center;font-size:3rem;margin-bottom:50px}
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+.card{
+background:rgba(255,255,255,.05);
+border:1px solid rgba(255,255,255,.08);
+backdrop-filter:blur(20px);
+border-radius:24px;
+padding:25px;
+transition:.4s;
+transform-style:preserve-3d;
+}
+.card:hover{
+transform:perspective(1000px) rotateX(5deg) rotateY(-5deg) translateY(-10px);
+box-shadow:0 0 40px rgba(0,255,255,.2);
+}
+.card h3{margin-bottom:10px}
+.exp img{
+width:100%;height:240px;object-fit:cover;border-radius:16px;margin-bottom:15px
+}
+.stats .card{text-align:center}
+.stats h3{font-size:3rem;color:#8ef}
+.contact{
+max-width:850px;margin:auto;
+background:rgba(255,255,255,.05);
+border:1px solid rgba(255,255,255,.08);
+padding:40px;border-radius:30px;
+backdrop-filter:blur(20px);
+text-align:center;
+}
+footer{text-align:center;padding:40px;color:#9aa}
+</style>
+</head>
+<body>
+
+<nav>
+<div><strong>𝑽𝑬𝒀𝑹𝑶𝑵</strong></div>
+<div>
+<a href="#services">Services</a>
+<a href="#experience">Experience</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+
+<section class="hero">
+<img src="profile.png" class="avatar">
+<div class="online">● ONLINE</div>
+<h1>VEYRON</h1>
+<div class="type">Discord Bot • Minecraft Plugin • Web Developer</div>
+<div class="btns">
+<a class="btn" href="https://discord.gg/MYrZH4vgK">Join Discord</a>
+<a class="btn" href="#projects">View Projects</a>
+</div>
+<p style="margin-top:20px">Discord: <b>va_r7</b></p>
+</section>
+
+<section id="services">
+<h2 class="title">𝑺𝒆𝒓𝒗𝒊𝒄𝒆𝒔</h2>
+<div class="grid">
+<div class="card"><h3> 𝑫𝒊𝒔𝒄𝒐𝒓𝒅 𝑩𝒐𝒕𝒔</h3><p>Advanced moderation, tickets, economy, AI and custom systems.</p></div>
+<div class="card"><h3>⛏ 𝑴𝒊𝒏𝒆𝒄𝒓𝒂𝒇𝒕 𝑷𝒍𝒖𝒈𝒊𝒏s</h3><p>Paper, Spigot, Velocity and custom gameplay mechanics.</p></div>
+<div class="card"><h3>🌐 𝑾𝒆𝒃 𝑫𝒆𝒗𝒆𝒍𝒐𝒑𝒎𝒆𝒏t</h3><p>Modern portfolio websites and dashboards.</p></div>
+<div class="card"><h3> 𝑺𝒆𝒓𝒗𝒆𝒓 𝑴𝒂𝒏𝒂𝒈𝒆𝒎𝒆𝒏𝒕</h3><p>Optimization, setup and infrastructure management.</p></div>
+</div>
+</section>
+
+<section id="experience">
+<h2 class="title">𝑾𝒐𝒓𝒌𝒆𝒅 𝑾𝒊𝒕𝒉</h2>
+<div class="grid">
+<div class="card exp">
+<img src="zawahrah.png">
+<h3>Zawahrah Profile</h3>
+<p>Minecraft community, content creator support and Discord systems.</p>
+</div>
+<div class="card exp">
+<img src="aura-mc.jpg">
+<h3>Aura MC</h3>
+<p>Minecraft network development, plugins and server infrastructure.</p>
+</div>
+</div>
+</section>
+
+<section id="projects">
+<h2 class="title">𝑭𝒆𝒂𝒕𝒖𝒓𝒆𝒅 𝑷𝒓𝒐𝒋𝒆𝒄𝒕𝒔</h2>
+<div class="grid">
+<div class="card"><h3> 𝑻𝒊𝒄𝒌𝒆𝒕𝒔 𝒃𝒐𝒕</h3><p>Advanced Discord ticket system.</p></div>
+<div class="card"><h3>𝑨𝒖𝒓𝒂 𝑪𝒐𝒓e</h3><p>Core Minecraft server management plugin.</p></div>
+<div class="card"><h3>𝑴𝒐𝒅𝒆𝒓𝒂𝒕𝒊𝒐𝒏 𝑷𝒓𝒐</h3><p>Powerful moderation utilities.</p></div>
+<div class="card"><h3>𝑬𝒄𝒐𝒏𝒐𝒎𝒚 𝑺𝒚𝒔𝒕𝒆m</h3><p>Custom economy & rewards framework.</p></div>
+</div>
+</section>
+
+<section class="stats">
+<h2 class="title">𝑺𝒕𝒂𝒕𝒔</h2>
+<div class="grid">
+<div class="card"><h3>20+</h3><p>𝑫𝒊𝒔𝒄𝒐𝒓𝒅 𝑩𝒐𝒕�</p></div>
+<div class="card"><h3>10+</h3><p>𝑴𝒊𝒏𝒆𝒄𝒓𝒂𝒇𝒕 𝑷𝒍𝒖𝒈𝒊𝒏𝒔</p></div>
+<div class="card"><h3>15+</h3><p>𝑪𝒐𝒎𝒑𝒍𝒆𝒕𝒆𝒅 𝑷𝒓𝒐𝒋𝒆𝒄𝒕𝒔</p></div>
+<div class="card"><h3>2+</h3><p>𝑪𝒐𝒎𝒎𝒖𝒏𝒊𝒕𝒊𝒆𝒔</p></div>
+</div>
+</section>
+
+<section id="contact">
+<h2 class="title">𝑪𝒐𝒏𝒕𝒂𝒄t</h2>
+<div class="contact">
+<h2>va_r7</h2>
+<p>Discord & Minecraft Developer</p><br>
+<a class="btn" href="https://discord.gg/MYrZH4vgK">𝑱𝒐𝒊𝒏 𝑪𝒐𝒎𝒎𝒖𝒏𝒊𝒕𝒚</a>
+</div>
+</section>
+
+<footer>© 2026 VEYRON</footer>
+
+<script>
+// منع كليك يمين
+document.addEventListener("contextmenu", e => e.preventDefault());
+
+// منع بعض الاختصارات
+document.addEventListener("keydown", function(e) {
+    if (
+        e.key === "F12" ||
+        (e.ctrlKey && e.shiftKey && ["I", "J", "C"].includes(e.key.toUpperCase())) ||
+        (e.ctrlKey && e.key.toUpperCase() === "U")
+    ) {
+        e.preventDefault();
+    }
+});
+</script>
+
+</body>
+</html>
